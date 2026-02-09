@@ -22,7 +22,7 @@ export const SITE_INFO = {
   email: "info@scudosanitas.it",
   piva: "DA INSERIRE",
   hours: "DA INSERIRE",
-  googleReviewsUrl: "DA INSERIRE",
+  googleReviewsUrl: "https://www.google.com/search?sca_esv=0cdd55f649411b52&sxsrf=ANbL-n6R-xgzf0sXvyUBy46rgoTk6A1vCw:1770640256857&q=maria+grazia+porpora+ginecologa&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qOczCHe0JMph8kKr6fLE1rAP24vkDtK6erDDEt84AX08He6-EXeSnB__oqg-AnulyYzvcR0k%3D&uds=ALYpb_mVCDtJE7tUaAp18ol_X8XU0qscC6rgVTKLiUI2ti-zu-hAtaKT5soPmSlSoKOpoLopeS8C6Hg1ancp1KNwUgLeyhtY52mv96YZixQLEJDVouIL19tTo5k81nJSamyuuET8WdfS&sa=X&ved=2ahUKEwiBsqP8tMySAxXC9LsIHRZeO9UQ3PALegQIGhAE&biw=1528&bih=732&dpr=1.25",
   googleMapsUrl: "https://www.google.com/maps/place/Prof.+Maria+Grazia+Porpora+specialista+in+Ginecologia+e+Ostetricia/@41.9097692,12.512733,14z/data=!4m14!1m7!3m6!1s0x132f61a3e027238f:0x1686b64522863eab!2sProf.+Maria+Grazia+Porpora+specialista+in+Ginecologia+e+Ostetricia!8m2!3d41.9097692!4d12.512733!16s%2Fg%2F11fm_bmgqq!3m5!1s0x132f61a3e027238f:0x1686b64522863eab!8m2!3d41.9097692!4d12.512733!16s%2Fg%2F11fm_bmgqq?entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D",
   reviewScore: "4.8",
 };
