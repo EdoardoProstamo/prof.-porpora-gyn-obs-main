@@ -23,7 +23,7 @@ export const SITE_INFO = {
   piva: "DA INSERIRE",
   hours: "DA INSERIRE",
   googleReviewsUrl: "DA INSERIRE",
-  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Via+Giorgio+Baglivi+7+Roma",
+  googleMapsUrl: "https://www.google.com/maps/place/Prof.+Maria+Grazia+Porpora+specialista+in+Ginecologia+e+Ostetricia/@41.9097692,12.512733,14z/data=!4m14!1m7!3m6!1s0x132f61a3e027238f:0x1686b64522863eab!2sProf.+Maria+Grazia+Porpora+specialista+in+Ginecologia+e+Ostetricia!8m2!3d41.9097692!4d12.512733!16s%2Fg%2F11fm_bmgqq!3m5!1s0x132f61a3e027238f:0x1686b64522863eab!8m2!3d41.9097692!4d12.512733!16s%2Fg%2F11fm_bmgqq?entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D",
   reviewScore: "4.8",
 };
 
